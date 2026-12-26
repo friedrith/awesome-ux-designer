@@ -9,6 +9,7 @@ Each software may appears in several categories. Besides in each category, tools
 - [Airtable](https://airtable.com/)
 - [Appcues](https://www.appcues.com/)
 - [CrazyEgg](https://www.crazyegg.com/)
+- [Cotton](https://www.heycotton.app/for/ux-designers)
 - [Dscout](https://dscout.com/)
 - [EnjoyHQ](https://getenjoyhq.com/)
 - [Focus Vision](https://www.focusvision.com/)
